@@ -1,0 +1,7 @@
+git checkout --orphan project/hello-world
+creates a branch without history.
+uv init --no-package
+(create skeleton of project)
+uv add langchain
+
+uv add langchain-openai
